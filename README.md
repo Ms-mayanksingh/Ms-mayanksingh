@@ -15,7 +15,10 @@
 
 ### 🚀 Projects:
 
-| Project | What it does | Built with |
-|---|---|---|
-| [Project name](https://github.com/Ms-mayanksingh/REPO_NAME) | One line about it | Tools used |
-| [Project name](https://github.com/Ms-mayanksingh/REPO_NAME) | One line about it | Tools used |
+| Project | What it does | 
+|---|---|
+| [metadata-stripper](https://github.com/Ms-mayanksingh/metadata-stripper) | web tool to strip EXIF and metadata from photos before sharing |
+| [carpool](https://github.com/Ms-mayanksingh/carpool) | website for booking/hosting rides |
+| [maze-runner](https://github.com/Ms-mayanksingh/maze-runner) | reinforcement learned agent that walks through maze |
+| [portfolio-terminal](https://github.com/Ms-mayanksingh/portfolio-terminal) | web based terminal for accessing details about me |
+
