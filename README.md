@@ -1,8 +1,7 @@
 <p align="center"><img src="name.svg" width="600" alt="Mayank" /></p>
 
-## Hi, I'm Mayank 👋
+## >_ init_profile() — Glad you stopped by👋
 
-- 🎓 I'm a CS student at **NIT Calicut**
 - 📫 How to reach me: [email me](mailto:msmayanksingh27@gmail.com)
 - ⚡ Always up for projects
 
